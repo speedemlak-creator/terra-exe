@@ -1,0 +1,24 @@
+{
+  "seed": "2770b04064f32ed6c7484a90b2d44d2d50c4ac23936c4e018632cee801a445e0",
+  "utc": "2026-11-28T22:37:01.036142+00:00",
+  "kp_index": {
+    "time": "2026-11-28T18:00:00",
+    "kp_index": 4.67
+  },
+  "iss": {
+    "lat": -3.5042132331561,
+    "lon": 154.89144534282,
+    "altitude_km": 418.20170587343,
+    "time": 1795905420
+  },
+  "earthquake_count_24h": 62,
+  "strongest_quake": {
+    "mag": 6.7,
+    "place": "62 km NNW of Yelizovo, Russia",
+    "lon": 157.9928,
+    "lat": 53.7048,
+    "depth": 191,
+    "time": 1795871707475
+  },
+  "proof": "4fc1163477697fbb9f572a64666b57d5c0bdcab12a2d61e90b43f14750e029eb"
+}
