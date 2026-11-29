@@ -1,0 +1,24 @@
+{
+  "seed": "b71e5f48ef0217ca3790cca68cc5cac8ae90320cc2df54192cecbb3d5a24a8c6",
+  "utc": "2026-11-29T14:46:33.598678+00:00",
+  "kp_index": {
+    "time": "2026-11-29T09:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": 19.792368206249,
+    "lon": 74.811218278273,
+    "altitude_km": 416.82752051417,
+    "time": 1795963593
+  },
+  "earthquake_count_24h": 72,
+  "strongest_quake": {
+    "mag": 5.5,
+    "place": "189 km N of Hicks Bay, New Zealand",
+    "lon": 178.3801,
+    "lat": -35.8894,
+    "depth": 10,
+    "time": 1795885804081
+  },
+  "proof": "1e78e4e4689a5407348a84324affde3322705b58d3091bb6a329292ab13569bf"
+}
