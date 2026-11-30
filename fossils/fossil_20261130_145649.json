@@ -1,0 +1,24 @@
+{
+  "seed": "e5c056505a41a7447ca77f80822a4435f302b5fa02cd46f58fb535a9fea9a700",
+  "utc": "2026-11-30T14:56:49.997362+00:00",
+  "kp_index": {
+    "time": "2026-11-30T09:00:00",
+    "kp_index": 1.33
+  },
+  "iss": {
+    "lat": 12.918992371101,
+    "lon": -86.873237701069,
+    "altitude_km": 415.55018541755,
+    "time": 1796050609
+  },
+  "earthquake_count_24h": 80,
+  "strongest_quake": {
+    "mag": 7.4,
+    "place": "295 km ESE of Attu Station, Alaska",
+    "lon": 177.1494,
+    "lat": 51.7693,
+    "depth": 10,
+    "time": 1796008061480
+  },
+  "proof": "e4f300f7d310150d9bfeba721b8a713368a3923321232e1efe969f5d2ee88fca"
+}
