@@ -1,0 +1,24 @@
+{
+  "seed": "7cd5d67a4ec348b7a3fc12180cf71c3f1f7b6a4746e33d3db0590545256fbaea",
+  "utc": "2026-12-01T09:28:45.188424+00:00",
+  "kp_index": {
+    "time": "2026-12-01T06:00:00",
+    "kp_index": 0.0
+  },
+  "iss": {
+    "lat": 5.6142617896465,
+    "lon": -15.409050225957,
+    "altitude_km": 416.74786334487,
+    "time": 1796117325
+  },
+  "earthquake_count_24h": 95,
+  "strongest_quake": {
+    "mag": 6.8,
+    "place": "4 km ESE of Nueva Palestina, Mexico",
+    "lon": -93.598,
+    "lat": 16.475,
+    "depth": 138.61,
+    "time": 1796045761024
+  },
+  "proof": "774c60f1b6adbd40801803140a26f1056076ec444215d28fe3db0e840cac6ea9"
+}
