@@ -1,0 +1,24 @@
+{
+  "seed": "765ac44428a1618c1098cf3e40c4dfd496d6c01399bb206a48dec0e25965ae84",
+  "utc": "2026-12-02T03:15:33.590277+00:00",
+  "kp_index": {
+    "time": "2026-12-02T00:00:00",
+    "kp_index": 0.67
+  },
+  "iss": {
+    "lat": -2.52278615848,
+    "lon": -108.95842268721,
+    "altitude_km": 419.30710396382,
+    "time": 1796181333
+  },
+  "earthquake_count_24h": 45,
+  "strongest_quake": {
+    "mag": 5.2,
+    "place": "33 km WSW of Nanwalek, Alaska",
+    "lon": -152.47,
+    "lat": 59.243,
+    "depth": 69.7,
+    "time": 1796180245806
+  },
+  "proof": "5bc67ebfbd49897730644bfbc7858df2e1dadde4aa3e59e27a5be066bd91b8c0"
+}
