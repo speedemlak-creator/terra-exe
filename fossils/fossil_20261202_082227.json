@@ -1,0 +1,24 @@
+{
+  "seed": "83129481dcff051da44b802fb95138a26768231ac3bbafb63ea118f563389982",
+  "utc": "2026-12-02T08:22:27.311803+00:00",
+  "kp_index": {
+    "time": "2026-12-02T03:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": -46.484256183257,
+    "lon": -64.953782580628,
+    "altitude_km": 437.90037081262,
+    "time": 1796199747
+  },
+  "earthquake_count_24h": 52,
+  "strongest_quake": {
+    "mag": 5.3,
+    "place": "71 km N of Isangel, Vanuatu",
+    "lon": 169.3106,
+    "lat": -18.8952,
+    "depth": 243.217,
+    "time": 1796191363034
+  },
+  "proof": "9e462e8ec1ac30babb73f7c7125e51322afd26727e213f01bf212fea02246a47"
+}
