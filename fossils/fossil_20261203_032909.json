@@ -1,0 +1,24 @@
+{
+  "seed": "f282888848f2b0c2b214d92c47fd571c747b7cc320de0acc4613d9e21244f1ac",
+  "utc": "2026-12-03T03:29:09.106447+00:00",
+  "kp_index": {
+    "time": "2026-12-03T00:00:00",
+    "kp_index": 1.0
+  },
+  "iss": {
+    "lat": 41.964828584995,
+    "lon": 104.73277455385,
+    "altitude_km": 417.08260189199,
+    "time": 1796268549
+  },
+  "earthquake_count_24h": 76,
+  "strongest_quake": {
+    "mag": 5.6,
+    "place": "southeast of Easter Island",
+    "lon": -102.7044,
+    "lat": -35.7254,
+    "depth": 10,
+    "time": 1796266625510
+  },
+  "proof": "b8d01ade36233643140967002acace07438b473f358ec261db27c32ad4bda785"
+}
