@@ -1,0 +1,24 @@
+{
+  "seed": "ab7204b63084e0bf03664a9248eae619b36b5815413555b43450da9a337701ad",
+  "utc": "2026-12-04T14:58:16.434449+00:00",
+  "kp_index": {
+    "time": "2026-12-04T09:00:00",
+    "kp_index": 2.33
+  },
+  "iss": {
+    "lat": 24.949683183845,
+    "lon": -99.912958456234,
+    "altitude_km": 416.10172085847,
+    "time": 1796396296
+  },
+  "earthquake_count_24h": 67,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "121 km S of Unalaska, Alaska",
+    "lon": -166.6302,
+    "lat": 52.7821,
+    "depth": 17.493,
+    "time": 1796354601690
+  },
+  "proof": "764794bcca4cd623a1bc2e5b4c217607d7de70a7f27fd6f2548e76c9f7cb7f45"
+}
