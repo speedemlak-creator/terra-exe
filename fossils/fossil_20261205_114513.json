@@ -1,0 +1,24 @@
+{
+  "seed": "352bb7137ba7f017fe48dfe63d77030d60be97835e800af755f240f28f2baa83",
+  "utc": "2026-12-05T11:45:13.687426+00:00",
+  "kp_index": {
+    "time": "2026-12-05T06:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": -5.4916304384949,
+    "lon": 106.06189798149,
+    "altitude_km": 419.03518821873,
+    "time": 1796471113
+  },
+  "earthquake_count_24h": 44,
+  "strongest_quake": {
+    "mag": 6.4,
+    "place": "Fiji region",
+    "lon": -179.6413,
+    "lat": -21.8333,
+    "depth": 571,
+    "time": 1796422557515
+  },
+  "proof": "7f34177047eff28aacc89c819c0910be75416fbcbb6253f11c254e6bef52447a"
+}
