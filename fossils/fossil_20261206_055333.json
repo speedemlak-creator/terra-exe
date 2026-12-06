@@ -1,0 +1,24 @@
+{
+  "seed": "95c3f11316565373abcf785d04b2cb0238c3dfe8ac7f3b252fa0b0e299ecfa5f",
+  "utc": "2026-12-06T05:53:33.032423+00:00",
+  "kp_index": {
+    "time": "2026-12-06T00:00:00",
+    "kp_index": 3.0
+  },
+  "iss": {
+    "lat": 51.615105735382,
+    "lon": 88.8145626913,
+    "altitude_km": 418.68498103586,
+    "time": 1796536412
+  },
+  "earthquake_count_24h": 49,
+  "strongest_quake": {
+    "mag": 4.9,
+    "place": "96 km SE of Ozernovskiy, Russia",
+    "lon": 157.5846,
+    "lat": 50.957,
+    "depth": 56.238,
+    "time": 1796478959572
+  },
+  "proof": "a0e4851a7f36c298e59ed7a6ef0adcd979431e03806dce5a5479af615274036b"
+}
