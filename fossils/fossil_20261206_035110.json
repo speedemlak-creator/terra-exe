@@ -1,0 +1,24 @@
+{
+  "seed": "860986620374b2e88c2d70e12d0ba401ff195a34e46ce657a02e5cd1f32a4a64",
+  "utc": "2026-12-06T03:51:10.677802+00:00",
+  "kp_index": {
+    "time": "2026-12-06T00:00:00",
+    "kp_index": 3.0
+  },
+  "iss": {
+    "lat": -22.071833355152,
+    "lon": 17.63047313822,
+    "altitude_km": 426.68893883058,
+    "time": 1796529070
+  },
+  "earthquake_count_24h": 48,
+  "strongest_quake": {
+    "mag": 6.1,
+    "place": "southern East Pacific Rise",
+    "lon": -124.3657,
+    "lat": -56.0877,
+    "depth": 10,
+    "time": 1796449775412
+  },
+  "proof": "013090226ab25148c98abbab04330c5166cd2ed3d82d8c1d7e23e94456f7f7f7"
+}
