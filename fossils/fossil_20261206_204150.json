@@ -1,0 +1,24 @@
+{
+  "seed": "84cc8c5f255f1c93430653f41ca0a5cf30718cda9489979b0d891d8f8efaa9e1",
+  "utc": "2026-12-06T20:41:50.284611+00:00",
+  "kp_index": {
+    "time": "2026-12-06T15:00:00",
+    "kp_index": 1.67
+  },
+  "iss": {
+    "lat": -47.642205539545,
+    "lon": 79.699028427595,
+    "altitude_km": 438.50338093359,
+    "time": 1796589710
+  },
+  "earthquake_count_24h": 48,
+  "strongest_quake": {
+    "mag": 5.6,
+    "place": "D'Entrecasteaux Islands region",
+    "lon": 154.1799,
+    "lat": -9.8918,
+    "depth": 10,
+    "time": 1796559693670
+  },
+  "proof": "a8878075a18512bffb4e50e096bfe09f54a250a941908d38e168e7b27952ccd4"
+}
