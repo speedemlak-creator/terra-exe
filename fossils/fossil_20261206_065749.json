@@ -1,0 +1,24 @@
+{
+  "seed": "32d15e3e5f84f330f9e585d297067bdeacc9836c43a282b674beabc26cc66584",
+  "utc": "2026-12-06T06:57:49.435651+00:00",
+  "kp_index": {
+    "time": "2026-12-06T03:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": -19.349903784197,
+    "lon": -27.235247798703,
+    "altitude_km": 425.56710162372,
+    "time": 1796540269
+  },
+  "earthquake_count_24h": 53,
+  "strongest_quake": {
+    "mag": 5.6,
+    "place": "108 km NNE of Bangkalan, Indonesia",
+    "lon": 113.084,
+    "lat": -6.1264,
+    "depth": 588.668,
+    "time": 1796536999431
+  },
+  "proof": "47c7659b1792326a2ec5249f74f416097877982e10eb32d038c9d085d75d42a1"
+}
