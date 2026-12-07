@@ -1,0 +1,24 @@
+{
+  "seed": "c2827387d4dfb5773f13cea20afdce67ec21254e8dbee2256887c676178a3552",
+  "utc": "2026-12-07T14:56:56.350132+00:00",
+  "kp_index": {
+    "time": "2026-12-07T09:00:00",
+    "kp_index": 1.67
+  },
+  "iss": {
+    "lat": -27.45272031231,
+    "lon": 65.266237737452,
+    "altitude_km": 427.13260897842,
+    "time": 1796655416
+  },
+  "earthquake_count_24h": 48,
+  "strongest_quake": {
+    "mag": 5.2,
+    "place": "57 km NW of Baa, Indonesia",
+    "lon": 122.7149,
+    "lat": -10.3308,
+    "depth": 55.58,
+    "time": 1796578437347
+  },
+  "proof": "8688bdef704c23113ae170de92914e46c084ac015f37e0e01ebbe14ba2ba8203"
+}
