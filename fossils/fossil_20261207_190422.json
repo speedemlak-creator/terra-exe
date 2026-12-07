@@ -1,0 +1,24 @@
+{
+  "seed": "0513d37ed552510f9f391672b69b41acca5ba3e3ea2957226108c45371d72f63",
+  "utc": "2026-12-07T19:04:22.875547+00:00",
+  "kp_index": {
+    "time": "2026-12-07T15:00:00",
+    "kp_index": 1.33
+  },
+  "iss": {
+    "lat": 51.517048963582,
+    "lon": -103.81886573078,
+    "altitude_km": 418.46079350644,
+    "time": 1796670262
+  },
+  "earthquake_count_24h": 54,
+  "strongest_quake": {
+    "mag": 5,
+    "place": "133 km ENE of Diego de Almagro, Chile",
+    "lon": -68.8516,
+    "lat": -25.8565,
+    "depth": 106.647,
+    "time": 1796649134683
+  },
+  "proof": "97a0b4792412ed9d0f668db826a19d06b1d7ef4d448b86f8ca7b153e7a69f175"
+}
