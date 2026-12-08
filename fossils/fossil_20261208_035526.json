@@ -1,0 +1,24 @@
+{
+  "seed": "820f359d57f45fce38a9881ae5f681dc1301131b964aec4ddc3883ce140272a2",
+  "utc": "2026-12-08T03:55:26.141836+00:00",
+  "kp_index": {
+    "time": "2026-12-08T00:00:00",
+    "kp_index": 1.0
+  },
+  "iss": {
+    "lat": -4.989088820471,
+    "lon": 19.347873571433,
+    "altitude_km": 420.88553684344,
+    "time": 1796702125
+  },
+  "earthquake_count_24h": 50,
+  "strongest_quake": {
+    "mag": 5,
+    "place": "180 km SE of Hihifo, Tonga",
+    "lon": -172.6446,
+    "lat": -17.1496,
+    "depth": 10,
+    "time": 1796693331251
+  },
+  "proof": "af393e2ad18fd2d6e4b13ac22177bca7c852353f78e09b9a768a7bc69b6ad2c2"
+}
