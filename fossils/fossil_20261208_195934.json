@@ -1,0 +1,24 @@
+{
+  "seed": "1e75a921893a27e1a3cec1e1c36264792df250f90bb16e0b07535ade016c2162",
+  "utc": "2026-12-08T19:59:34.236058+00:00",
+  "kp_index": {
+    "time": "2026-12-08T15:00:00",
+    "kp_index": 1.67
+  },
+  "iss": {
+    "lat": 35.812380686059,
+    "lon": -76.34167224202,
+    "altitude_km": 415.34474416426,
+    "time": 1796759974
+  },
+  "earthquake_count_24h": 32,
+  "strongest_quake": {
+    "mag": 5,
+    "place": "120 km SSW of Kokopo, Papua New Guinea",
+    "lon": 151.7435,
+    "lat": -5.2975,
+    "depth": 57.432,
+    "time": 1796706724543
+  },
+  "proof": "c84fab34eb60aeb2ce632e3f6b8459e19b9d0aeb9aad385b23c9fee7f2827cac"
+}
