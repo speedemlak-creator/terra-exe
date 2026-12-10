@@ -1,0 +1,24 @@
+{
+  "seed": "cc7481a78b41f952c9eed61e66b74e7071449aac465d8725a12b5099880d5452",
+  "utc": "2026-12-10T11:39:14.360772+00:00",
+  "kp_index": {
+    "time": "2026-12-10T06:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": -1.671810044103,
+    "lon": -107.7740692475,
+    "altitude_km": 420.47988381862,
+    "time": 1796902754
+  },
+  "earthquake_count_24h": 43,
+  "strongest_quake": {
+    "mag": 5.9,
+    "place": "western Indian-Antarctic Ridge",
+    "lon": 123.7123,
+    "lat": -48.8764,
+    "depth": 10,
+    "time": 1796827745132
+  },
+  "proof": "e89fedc7903ea5eb063983db2b5608aaa59f54e8a539d22c89a2c0b3ef8832fa"
+}
