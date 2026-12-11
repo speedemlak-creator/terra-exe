@@ -1,0 +1,24 @@
+{
+  "seed": "943250e77897fb56a64e96e30e9c8bbc43c343ba0bc00f3584a5a4d6f21542b4",
+  "utc": "2026-12-11T01:14:23.304622+00:00",
+  "kp_index": {
+    "time": "2026-12-10T21:00:00",
+    "kp_index": 1.67
+  },
+  "iss": {
+    "lat": -51.000693088796,
+    "lon": -30.093384323912,
+    "altitude_km": 439.35215600289,
+    "time": 1796951663
+  },
+  "earthquake_count_24h": 36,
+  "strongest_quake": {
+    "mag": 5.1,
+    "place": "Pulau Pulau Tanimbar, Indonesia",
+    "lon": 130.2902,
+    "lat": -7.9559,
+    "depth": 10,
+    "time": 1796919733584
+  },
+  "proof": "9417c5ac21b8b804ee083ad4c6c8b51c0cb90a1b0280ebafb576d5474e11ee7b"
+}
