@@ -1,0 +1,24 @@
+{
+  "seed": "9e36c776d8a80de18ef7a2b665f690de5724a9b8a07ccd1ddaa2698bbcb8068d",
+  "utc": "2026-12-12T09:15:19.619684+00:00",
+  "kp_index": {
+    "time": "2026-12-12T06:00:00",
+    "kp_index": 2.33
+  },
+  "iss": {
+    "lat": 10.686990068514,
+    "lon": 89.691625711167,
+    "altitude_km": 413.65712031882,
+    "time": 1797066919
+  },
+  "earthquake_count_24h": 35,
+  "strongest_quake": {
+    "mag": 5.1,
+    "place": "238 km W of Adak, Alaska",
+    "lon": 179.9356,
+    "lat": 51.6345,
+    "depth": 10,
+    "time": 1796995200264
+  },
+  "proof": "f21bd15d8a3e9ae74ff3ce1582e4a15118be236b59b84d8402fd19204872c4de"
+}
