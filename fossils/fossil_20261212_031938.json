@@ -1,0 +1,24 @@
+{
+  "seed": "3458fc9de4517aacec2480546bddb9bf7594388a7c47884f958667033fa9df1c",
+  "utc": "2026-12-12T03:19:38.658588+00:00",
+  "kp_index": {
+    "time": "2026-12-12T00:00:00",
+    "kp_index": 2.33
+  },
+  "iss": {
+    "lat": -35.372766571529,
+    "lon": -137.39147541819,
+    "altitude_km": 429.6698286266,
+    "time": 1797045578
+  },
+  "earthquake_count_24h": 44,
+  "strongest_quake": {
+    "mag": 5.2,
+    "place": "8 km NNW of Minto, Alaska",
+    "lon": -149.4,
+    "lat": 65.228,
+    "depth": 5,
+    "time": 1796965244616
+  },
+  "proof": "169ca46c9227dcb34a3ade0fdfb35c3c194b38a4758c91a78e2efef554b5ca22"
+}
