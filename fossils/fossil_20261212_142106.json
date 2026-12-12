@@ -1,0 +1,24 @@
+{
+  "seed": "c7e5e16812e6c3665b77a1790aeee9148f2c3b6a1daa232f05f5693fe060ff93",
+  "utc": "2026-12-12T14:21:06.298006+00:00",
+  "kp_index": {
+    "time": "2026-12-12T09:00:00",
+    "kp_index": 1.67
+  },
+  "iss": {
+    "lat": -51.747912932102,
+    "lon": 113.52596204555,
+    "altitude_km": 439.13045014464,
+    "time": 1797085266
+  },
+  "earthquake_count_24h": 42,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "199 km NW of Tobelo, Indonesia",
+    "lon": 126.5693,
+    "lat": 2.803,
+    "depth": 51.345,
+    "time": 1797074440920
+  },
+  "proof": "e5cf93da66304660760c50201db617785f1c9d62f2566ae22331ae2b416dc7bc"
+}
