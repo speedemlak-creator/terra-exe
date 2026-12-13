@@ -1,0 +1,24 @@
+{
+  "seed": "371bf16ab647468b39ec378bcc28b6df28f87199ecc6f98beca29468f7cbfb5e",
+  "utc": "2026-12-13T19:00:45.423515+00:00",
+  "kp_index": {
+    "time": "2026-12-13T15:00:00",
+    "kp_index": 0.67
+  },
+  "iss": {
+    "lat": 50.860045678748,
+    "lon": -131.80270916535,
+    "altitude_km": 418.63152650902,
+    "time": 1797188445
+  },
+  "earthquake_count_24h": 46,
+  "strongest_quake": {
+    "mag": 5.3,
+    "place": "south of the Fiji Islands",
+    "lon": 179.7949,
+    "lat": -25.3125,
+    "depth": 513.848,
+    "time": 1797112323000
+  },
+  "proof": "199c8c08d4d41eea3423bdc2f2bd27309297916ed79361901ce58db7862852f5"
+}
