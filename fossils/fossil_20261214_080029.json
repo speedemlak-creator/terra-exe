@@ -1,0 +1,24 @@
+{
+  "seed": "54c2ceaeb5deb2a0a0b5506766ec46ea70825d663cb07a87a30555baca6634b1",
+  "utc": "2026-12-14T08:00:29.926500+00:00",
+  "kp_index": {
+    "time": "2026-12-14T03:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": -44.271846814876,
+    "lon": 155.50867443856,
+    "altitude_km": 433.86099865537,
+    "time": 1797235229
+  },
+  "earthquake_count_24h": 47,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "73 km ENE of Dingxi, China",
+    "lon": 105.3684,
+    "lat": 35.8443,
+    "depth": 10,
+    "time": 1797196400947
+  },
+  "proof": "3a151d933af9346f4f5a0e45ed94b39d25d26c7b89625272176dee8eed794e19"
+}
