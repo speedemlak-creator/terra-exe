@@ -1,0 +1,24 @@
+{
+  "seed": "25359a0d2acd9f9de7edb8f9bb271f50e2d6911b675b5789eead6cba25b22053",
+  "utc": "2026-12-15T01:18:25.713216+00:00",
+  "kp_index": {
+    "time": "2026-12-14T21:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": -39.091413055902,
+    "lon": -18.153738335626,
+    "altitude_km": 434.53461363827,
+    "time": 1797297505
+  },
+  "earthquake_count_24h": 43,
+  "strongest_quake": {
+    "mag": 5.7,
+    "place": "46 km ENE of Ossora, Russia",
+    "lon": 163.8266,
+    "lat": 59.4069,
+    "depth": 10,
+    "time": 1797242903499
+  },
+  "proof": "1220b4b71d5c05baf5535736d6fb95307563cc8cfc439ea71b5a58b67adfd599"
+}
