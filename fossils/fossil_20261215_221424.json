@@ -1,0 +1,24 @@
+{
+  "seed": "3fa038953d982c1adfe10efd6febe271391ce91de6d0f347b98ab77d912adfc6",
+  "utc": "2026-12-15T22:14:24.918549+00:00",
+  "kp_index": {
+    "time": "2026-12-15T18:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": 32.717237137286,
+    "lon": -147.94787159894,
+    "altitude_km": 414.23974623317,
+    "time": 1797372864
+  },
+  "earthquake_count_24h": 40,
+  "strongest_quake": {
+    "mag": 5.3,
+    "place": "24 km NW of Norsup, Vanuatu",
+    "lon": 167.218,
+    "lat": -15.9244,
+    "depth": 34.061,
+    "time": 1797361947705
+  },
+  "proof": "ad27a0460dd61332db840fd51f7742ac23840ed31be2c899c675bdf06c8d9bc4"
+}
