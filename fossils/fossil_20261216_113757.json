@@ -1,0 +1,24 @@
+{
+  "seed": "c1dc58d01e8594fa73db83adc79410096ebda24fb6f4c86bba75938a65954837",
+  "utc": "2026-12-16T11:37:57.253743+00:00",
+  "kp_index": {
+    "time": "2026-12-16T06:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": 9.3926809192526,
+    "lon": -134.28174022265,
+    "altitude_km": 419.68589461881,
+    "time": 1797421076
+  },
+  "earthquake_count_24h": 50,
+  "strongest_quake": {
+    "mag": 5.7,
+    "place": "Bonin Islands, Japan region",
+    "lon": 138.92,
+    "lat": 27.4159,
+    "depth": 567.115,
+    "time": 1797382848563
+  },
+  "proof": "33d6970d35c89f69fdd55f2e407e4188b3cab51d439c4f86047ada6c7ab2f80b"
+}
