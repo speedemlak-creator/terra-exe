@@ -1,0 +1,24 @@
+{
+  "seed": "a153794d80425b592034704ae0222770e554c5132efdaa17ad50ff2ac23f9606",
+  "utc": "2026-12-17T04:37:43.473006+00:00",
+  "kp_index": {
+    "time": "2026-12-17T00:00:00",
+    "kp_index": 1.67
+  },
+  "iss": {
+    "lat": 4.69854359931,
+    "lon": -37.206286905114,
+    "altitude_km": 420.45402955739,
+    "time": 1797482263
+  },
+  "earthquake_count_24h": 37,
+  "strongest_quake": {
+    "mag": 5.7,
+    "place": "Rat Islands, Aleutian Islands, Alaska",
+    "lon": 178.2,
+    "lat": 52.3539,
+    "depth": 146,
+    "time": 1797455582197
+  },
+  "proof": "079dd146cf899ea932c3230954b8d8b087d2f75de28c1d15f81e7446ec3a8b59"
+}
