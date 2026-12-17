@@ -1,0 +1,24 @@
+{
+  "seed": "cf8aebd03dfc020a5bff4c44050d4e548034e2167fd3319f4b36ebaced3c9518",
+  "utc": "2026-12-17T22:27:18.270698+00:00",
+  "kp_index": {
+    "time": "2026-12-17T18:00:00",
+    "kp_index": 0.33
+  },
+  "iss": {
+    "lat": -10.515620292184,
+    "lon": -124.31675935093,
+    "altitude_km": 416.75207407358,
+    "time": 1797546437
+  },
+  "earthquake_count_24h": 31,
+  "strongest_quake": {
+    "mag": 5.1,
+    "place": "80 km N of Ruteng, Indonesia",
+    "lon": 120.3596,
+    "lat": -7.8869,
+    "depth": 13.121,
+    "time": 1797518217427
+  },
+  "proof": "a1a905a66042225ba07964dfdccb90071344e2ec588716e59b19022e6e4b11db"
+}
