@@ -1,0 +1,24 @@
+{
+  "seed": "5ab511ca04ab97baed1dfda0b4978482ee7a30c388beb60caa241c1f8fc06b34",
+  "utc": "2026-12-18T13:44:19.205649+00:00",
+  "kp_index": {
+    "time": "2026-12-18T09:00:00",
+    "kp_index": 0.67
+  },
+  "iss": {
+    "lat": 24.021672909092,
+    "lon": -26.297687087133,
+    "altitude_km": 412.96704582564,
+    "time": 1797601458
+  },
+  "earthquake_count_24h": 40,
+  "strongest_quake": {
+    "mag": 7.1,
+    "place": "180 km NE of Nemuro, Japan",
+    "lon": 147.6085,
+    "lat": 44.0264,
+    "depth": 79.744,
+    "time": 1797598485853
+  },
+  "proof": "09503058ac55a3992a9ae205bf3fcf21d0827431e12da7d9245834c07c06ee17"
+}
