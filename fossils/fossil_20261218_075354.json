@@ -1,0 +1,24 @@
+{
+  "seed": "927739b529fb4ce60b475db6c34448de99c54f2ad73f46bb9740913f8c1a0066",
+  "utc": "2026-12-18T07:53:54.860383+00:00",
+  "kp_index": {
+    "time": "2026-12-18T03:00:00",
+    "kp_index": 1.0
+  },
+  "iss": {
+    "lat": -37.290186038541,
+    "lon": 120.12529677536,
+    "altitude_km": 428.67874721512,
+    "time": 1797580434
+  },
+  "earthquake_count_24h": 38,
+  "strongest_quake": {
+    "mag": 5.9,
+    "place": "76 km SSW of Ende, Indonesia",
+    "lon": 121.3981,
+    "lat": -9.4871,
+    "depth": 104.467,
+    "time": 1797577608168
+  },
+  "proof": "de27c5331c34540d80823cad753e9e62232d00f09043ca53b667fc25902d01fd"
+}
