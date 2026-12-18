@@ -1,0 +1,24 @@
+{
+  "seed": "0f0de4193f5a9cab9c05b34674cd34f33d6f5d696ba943e883a58aa95220413f",
+  "utc": "2026-12-18T19:37:23.297267+00:00",
+  "kp_index": {
+    "time": "2026-12-18T15:00:00",
+    "kp_index": 1.0
+  },
+  "iss": {
+    "lat": 50.169507431176,
+    "lon": 155.23461209855,
+    "altitude_km": 420.70318925298,
+    "time": 1797622643
+  },
+  "earthquake_count_24h": 42,
+  "strongest_quake": {
+    "mag": 7.1,
+    "place": "East of Hokkaido, Japan",
+    "lon": 147.6085,
+    "lat": 44.0264,
+    "depth": 79.744,
+    "time": 1797598485853
+  },
+  "proof": "f205b544bf0b1ce861d90cbb3853fd984903c7202c2f914634149414f625c2cb"
+}
