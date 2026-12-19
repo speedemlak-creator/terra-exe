@@ -1,0 +1,24 @@
+{
+  "seed": "48fbb76b61f96b45bc7e49cfe20209c1ae13f10ef5c73e4380d163a10a044f08",
+  "utc": "2026-12-19T22:23:09.444195+00:00",
+  "kp_index": {
+    "time": "2026-12-19T18:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": -3.2555902416752,
+    "lon": -140.98384802445,
+    "altitude_km": 414.38257727639,
+    "time": 1797718989
+  },
+  "earthquake_count_24h": 45,
+  "strongest_quake": {
+    "mag": 5.8,
+    "place": "34 km ESE of Erciş, Turkey",
+    "lon": 43.7259,
+    "lat": 38.91,
+    "depth": 10,
+    "time": 1797716182332
+  },
+  "proof": "1f145df19bb4f990bbb9a98a92c11c97e5b91a8b04d1658862600eb9607685ec"
+}
