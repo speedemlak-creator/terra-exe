@@ -1,0 +1,24 @@
+{
+  "seed": "ed47f93709cb742928607a912757412027aca4140deb92a56d431f09a38849c3",
+  "utc": "2026-12-19T13:33:07.615095+00:00",
+  "kp_index": {
+    "time": "2026-12-19T09:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": -48.060623924699,
+    "lon": 109.95308116385,
+    "altitude_km": 437.01484621946,
+    "time": 1797687187
+  },
+  "earthquake_count_24h": 44,
+  "strongest_quake": {
+    "mag": 5.7,
+    "place": "252 km SE of Masohi, Indonesia",
+    "lon": 130.4188,
+    "lat": -5.059,
+    "depth": 10,
+    "time": 1797660181622
+  },
+  "proof": "908ef474c5cad73fcfd87696e653e686281d829f91e95c4973601554a5e18672"
+}
