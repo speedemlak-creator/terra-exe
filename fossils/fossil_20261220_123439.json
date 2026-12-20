@@ -1,0 +1,24 @@
+{
+  "seed": "6015725d19d3711f3e7d1a6eacb48ef5666f243801d17c20f22f1a5d76ade35d",
+  "utc": "2026-12-20T12:34:39.934805+00:00",
+  "kp_index": {
+    "time": "2026-12-20T09:00:00",
+    "kp_index": 0.33
+  },
+  "iss": {
+    "lat": -45.770725246262,
+    "lon": 54.037996411414,
+    "altitude_km": 432.83163215232,
+    "time": 1797770079
+  },
+  "earthquake_count_24h": 50,
+  "strongest_quake": {
+    "mag": 5.8,
+    "place": "South Sandwich Islands region",
+    "lon": -23.2279,
+    "lat": -60.9289,
+    "depth": 10,
+    "time": 1797728418662
+  },
+  "proof": "9374200950d506b1ed6937235c3009d7c1fb035ef8551c0497ad7b2212e4ae03"
+}
