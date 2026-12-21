@@ -1,0 +1,24 @@
+{
+  "seed": "6a1ce65bc771d013e42b8d2e64e223f43799067eacfd0b14d6a1022887f01e63",
+  "utc": "2026-12-21T09:49:27.999864+00:00",
+  "kp_index": {
+    "time": "2026-12-21T06:00:00",
+    "kp_index": 1.0
+  },
+  "iss": {
+    "lat": 24.268155169182,
+    "lon": 15.312894652536,
+    "altitude_km": 412.95517267323,
+    "time": 1797846567
+  },
+  "earthquake_count_24h": 40,
+  "strongest_quake": {
+    "mag": 5.2,
+    "place": "185 km NE of Neiafu, Tonga",
+    "lon": -172.5998,
+    "lat": -17.6194,
+    "depth": 10,
+    "time": 1797772165881
+  },
+  "proof": "e794a3708859579feb013a1c90d1c9c1cff60085bb3be037dd15a4da433a3194"
+}
