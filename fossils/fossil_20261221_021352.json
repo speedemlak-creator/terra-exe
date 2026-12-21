@@ -1,0 +1,24 @@
+{
+  "seed": "6db38092639ec70454bfa9124b7ecac490706e4a9589b9fc54e72b4d4ea9d2a5",
+  "utc": "2026-12-21T02:13:52.328401+00:00",
+  "kp_index": {
+    "time": "2026-12-20T21:00:00",
+    "kp_index": 3.0
+  },
+  "iss": {
+    "lat": -1.6894375152335,
+    "lon": 153.20910549224,
+    "altitude_km": 413.85888321501,
+    "time": 1797819232
+  },
+  "earthquake_count_24h": 48,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "northern Mid-Atlantic Ridge",
+    "lon": -27.619,
+    "lat": 45.951,
+    "depth": 10,
+    "time": 1797757005246
+  },
+  "proof": "66abc89354755d437d60ca77208d21df137cbbed92866f351c2e5601e1c61358"
+}
