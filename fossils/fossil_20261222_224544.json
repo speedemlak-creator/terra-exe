@@ -1,0 +1,24 @@
+{
+  "seed": "cf44f6ffe1515d9f96869ec85d0c986aa92d7d7dc4d923612fad5065318ce462",
+  "utc": "2026-12-22T22:45:44.187125+00:00",
+  "kp_index": {
+    "time": "2026-12-22T18:00:00",
+    "kp_index": 0.67
+  },
+  "iss": {
+    "lat": 50.271808446571,
+    "lon": 121.57831705765,
+    "altitude_km": 419.94262729022,
+    "time": 1797979543
+  },
+  "earthquake_count_24h": 29,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "120 km S of Akureyri, Iceland",
+    "lon": -17.7905,
+    "lat": 64.6137,
+    "depth": 10,
+    "time": 1797961411332
+  },
+  "proof": "830759cda90da468e2e218c3dd803582b6c49c984e6c3b3ac2c605fd76b73c54"
+}
