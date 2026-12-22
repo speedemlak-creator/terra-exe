@@ -1,0 +1,24 @@
+{
+  "seed": "9c5400bba08927f857c14a7f3a92635a30e6219b8c916948ec558ac5c6c0623a",
+  "utc": "2026-12-22T00:41:23.200613+00:00",
+  "kp_index": {
+    "time": "2026-12-21T21:00:00",
+    "kp_index": 1.33
+  },
+  "iss": {
+    "lat": 5.3132097390978,
+    "lon": -6.3609462916453,
+    "altitude_km": 421.06340454555,
+    "time": 1797900083
+  },
+  "earthquake_count_24h": 42,
+  "strongest_quake": {
+    "mag": 5.5,
+    "place": "54 km W of Atka, Alaska",
+    "lon": -174.9995,
+    "lat": 52.2169,
+    "depth": 118.503,
+    "time": 1797886024311
+  },
+  "proof": "00d75623fc10030fcc323e2a6eb70dc7e1f48fb9922624c8efe2547cc13bce02"
+}
