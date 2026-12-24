@@ -1,0 +1,24 @@
+{
+  "seed": "e539a79cbc0d90eb761a2eb08c8ae831cc5b3373c9077034d87287f043482186",
+  "utc": "2026-12-24T12:16:19.269869+00:00",
+  "kp_index": {
+    "time": "2026-12-24T09:00:00",
+    "kp_index": 4.0
+  },
+  "iss": {
+    "lat": -6.8209483415384,
+    "lon": -13.630638201184,
+    "altitude_km": 414.56514787996,
+    "time": 1798114578
+  },
+  "earthquake_count_24h": 47,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "Pacific-Antarctic Ridge",
+    "lon": -141.7883,
+    "lat": -56.6385,
+    "depth": 10,
+    "time": 1798091715373
+  },
+  "proof": "9e174e9af033bf299d3c6d573d7ca4b8940c86a400cadeba8fe6b5a576b4d791"
+}
