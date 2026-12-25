@@ -1,0 +1,24 @@
+{
+  "seed": "08e495c89c7b2668c5b0c748ff1355c2c0c935d632c796981f2ed52ff4007684",
+  "utc": "2026-12-25T18:29:33.862297+00:00",
+  "kp_index": {
+    "time": "2026-12-25T15:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": 15.126450158513,
+    "lon": 72.459741322607,
+    "altitude_km": 420.59524248338,
+    "time": 1798223373
+  },
+  "earthquake_count_24h": 34,
+  "strongest_quake": {
+    "mag": 5.1,
+    "place": "173 km ESE of Gizo, Solomon Islands",
+    "lon": 158.1527,
+    "lat": -8.9773,
+    "depth": 10,
+    "time": 1798190196739
+  },
+  "proof": "794de284cf2e922fdd4e9cf5b8c645e438fc0bae16fd68ba57cfcaaa995cb2fd"
+}
