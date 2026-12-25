@@ -1,0 +1,24 @@
+{
+  "seed": "b60f210bef3c56dc9f90c5866044b3a85691df3611e7ac156f76296c22eaa437",
+  "utc": "2026-12-25T11:56:41.060892+00:00",
+  "kp_index": {
+    "time": "2026-12-25T06:00:00",
+    "kp_index": 3.33
+  },
+  "iss": {
+    "lat": -44.947237817418,
+    "lon": 108.21846026223,
+    "altitude_km": 434.66571196301,
+    "time": 1798199800
+  },
+  "earthquake_count_24h": 37,
+  "strongest_quake": {
+    "mag": 5.3,
+    "place": "76 km SSE of Pondaguitan, Philippines",
+    "lon": 126.344,
+    "lat": 5.6923,
+    "depth": 114.925,
+    "time": 1798123032397
+  },
+  "proof": "74062e7a0b924c3bea9447c0e26f640f83b66af25a9dc544d1ce41e0ba859306"
+}
