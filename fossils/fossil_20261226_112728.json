@@ -1,0 +1,24 @@
+{
+  "seed": "47b58b5cd4f88cf0309233ac8a61e4bc25092a944cd0cc433ec44d3e1139f81f",
+  "utc": "2026-12-26T11:27:28.295807+00:00",
+  "kp_index": {
+    "time": "2026-12-26T06:00:00",
+    "kp_index": 1.33
+  },
+  "iss": {
+    "lat": 5.0309820974162,
+    "lon": 165.46889016869,
+    "altitude_km": 421.2657824483,
+    "time": 1798284448
+  },
+  "earthquake_count_24h": 49,
+  "strongest_quake": {
+    "mag": 5.5,
+    "place": "199 km N of Palu, Indonesia",
+    "lon": 119.93,
+    "lat": 0.8933,
+    "depth": 35,
+    "time": 1798235543612
+  },
+  "proof": "094cb14fd20edcfc0d939d033b42c1f6fd622e04a395c133d6ed90a3b2ab20e1"
+}
