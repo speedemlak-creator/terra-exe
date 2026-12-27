@@ -1,0 +1,24 @@
+{
+  "seed": "b319d54159b6827d46c62bda9fcfb347e0ca8168b2999328892abb3f73bf7eb8",
+  "utc": "2026-12-27T08:14:35.811560+00:00",
+  "kp_index": {
+    "time": "2026-12-27T03:00:00",
+    "kp_index": 1.33
+  },
+  "iss": {
+    "lat": 13.799031582022,
+    "lon": 13.420180445997,
+    "altitude_km": 412.23584570508,
+    "time": 1798359275
+  },
+  "earthquake_count_24h": 29,
+  "strongest_quake": {
+    "mag": 5.5,
+    "place": "190 km SSE of Baubau, Indonesia",
+    "lon": 123.4662,
+    "lat": -6.9537,
+    "depth": 639.433,
+    "time": 1798319317510
+  },
+  "proof": "3ae5fbcaae8544e984484516e852f9925327b48ada6b0f4faec1532eed74f10b"
+}
