@@ -1,0 +1,24 @@
+{
+  "seed": "ae13f385d70781e69e618d5dbed05ef94dd9962d11a788689d834b2da18a3198",
+  "utc": "2026-12-28T18:35:47.800645+00:00",
+  "kp_index": {
+    "time": "2026-12-28T15:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": -40.117058393877,
+    "lon": -97.678673364301,
+    "altitude_km": 427.25805012473,
+    "time": 1798482947
+  },
+  "earthquake_count_24h": 47,
+  "strongest_quake": {
+    "mag": 5.8,
+    "place": "216 km SE of Lorengau, Papua New Guinea",
+    "lon": 148.7332,
+    "lat": -3.3242,
+    "depth": 10,
+    "time": 1798406959461
+  },
+  "proof": "91553040aeaa17910ab83dc1fb2c56df53dfbd87c8af01e95fa9619566cd2f5a"
+}
