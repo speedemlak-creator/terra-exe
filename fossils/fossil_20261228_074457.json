@@ -1,0 +1,24 @@
+{
+  "seed": "f42700ef14064159ed22ed9861f9c796ffa88afdd7cfbf6681cdb11ffa338e8e",
+  "utc": "2026-12-28T07:44:57.609771+00:00",
+  "kp_index": {
+    "time": "2026-12-28T03:00:00",
+    "kp_index": 1.33
+  },
+  "iss": {
+    "lat": -37.887078377077,
+    "lon": 63.935684111063,
+    "altitude_km": 426.20067645513,
+    "time": 1798443897
+  },
+  "earthquake_count_24h": 43,
+  "strongest_quake": {
+    "mag": 5.8,
+    "place": "234 km WSW of Kavieng, Papua New Guinea",
+    "lon": 148.8987,
+    "lat": -3.5039,
+    "depth": 10,
+    "time": 1798407813640
+  },
+  "proof": "9ce58f8a02870acd0edc1ddae1ec2d1b32a464df14638f19864a199404699d69"
+}
