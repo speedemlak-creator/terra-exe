@@ -1,0 +1,24 @@
+{
+  "seed": "0c27249a995e5fe04fc2c656ecbdc518255ed16aaea8fc093a592e4b5e2244f7",
+  "utc": "2026-12-29T02:10:05.669864+00:00",
+  "kp_index": {
+    "time": "2026-12-28T21:00:00",
+    "kp_index": 2.33
+  },
+  "iss": {
+    "lat": -13.018561733329,
+    "lon": 115.80367287704,
+    "altitude_km": 415.72574320064,
+    "time": 1798510205
+  },
+  "earthquake_count_24h": 31,
+  "strongest_quake": {
+    "mag": 5.6,
+    "place": "295 km E of Levuka, Fiji",
+    "lon": -177.8961,
+    "lat": -17.9939,
+    "depth": 618.708,
+    "time": 1798441724591
+  },
+  "proof": "8fdfba95798856788719aa595f83d0f966c6b6c17c2e753318f7ead94015b879"
+}
