@@ -1,0 +1,24 @@
+{
+  "seed": "4c0d848c189aad70f7adfd65a2e5665924397778ae486cd5920f9d3773d1a8b6",
+  "utc": "2026-12-29T10:27:56.152421+00:00",
+  "kp_index": {
+    "time": "2026-12-29T06:00:00",
+    "kp_index": 4.0
+  },
+  "iss": {
+    "lat": -25.511327973245,
+    "lon": 136.73563222625,
+    "altitude_km": 427.5917154047,
+    "time": 1798540075
+  },
+  "earthquake_count_24h": 35,
+  "strongest_quake": {
+    "mag": 5.3,
+    "place": "86 km SSW of Acajutla, El Salvador",
+    "lon": -90.1782,
+    "lat": 12.8949,
+    "depth": 26.168,
+    "time": 1798487294766
+  },
+  "proof": "ab200f274b98e316ec59e3a8a1797df3a3a758f41023767468a01a5a487beb2d"
+}
