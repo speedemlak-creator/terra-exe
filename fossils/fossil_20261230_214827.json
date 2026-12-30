@@ -1,0 +1,24 @@
+{
+  "seed": "8c5848fd2d743f09ac7a45373f05a92c274ca9cfc22f9f8210af7334d3ef9a2e",
+  "utc": "2026-12-30T21:48:27.703743+00:00",
+  "kp_index": {
+    "time": "2026-12-30T18:00:00",
+    "kp_index": 3.33
+  },
+  "iss": {
+    "lat": -51.787522362781,
+    "lon": -110.4137454427,
+    "altitude_km": 433.86888055417,
+    "time": 1798667307
+  },
+  "earthquake_count_24h": 61,
+  "strongest_quake": {
+    "mag": 6,
+    "place": "50 km WNW of San Antonio de los Cobres, Argentina",
+    "lon": -66.7402,
+    "lat": -23.9806,
+    "depth": 186.875,
+    "time": 1798636121538
+  },
+  "proof": "3f235b0c5afb539aac1d47864937f86f6cacbc41d57eb6dcaaf6a58816884e28"
+}
