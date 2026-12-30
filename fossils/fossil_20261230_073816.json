@@ -1,0 +1,24 @@
+{
+  "seed": "2512f1ec0c4a3b7f8f17de668b52ec43dc5ddbfba343227c548d9a5a206dfc18",
+  "utc": "2026-12-30T07:38:16.135462+00:00",
+  "kp_index": {
+    "time": "2026-12-30T03:00:00",
+    "kp_index": 3.33
+  },
+  "iss": {
+    "lat": -25.4286070966,
+    "lon": 37.959958568001,
+    "altitude_km": 419.98071290003,
+    "time": 1798616295
+  },
+  "earthquake_count_24h": 38,
+  "strongest_quake": {
+    "mag": 5.3,
+    "place": "48 km E of ‘Ohonua, Tonga",
+    "lon": -174.4942,
+    "lat": -21.3759,
+    "depth": 10,
+    "time": 1798550261976
+  },
+  "proof": "a0c7ddee11c659145813b1cef036ac0f2f1681f6ccf9ec02b53c1f88a35956bf"
+}
