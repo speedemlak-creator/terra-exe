@@ -1,0 +1,24 @@
+{
+  "seed": "f2473060fe3cee6f3a775c26b73468e67e7e05cfe0435e61d1d5a45f7edc2e4a",
+  "utc": "2026-12-31T10:14:03.349526+00:00",
+  "kp_index": {
+    "time": "2026-12-31T06:00:00",
+    "kp_index": 2.33
+  },
+  "iss": {
+    "lat": -50.470351447362,
+    "lon": 77.889564707069,
+    "altitude_km": 433.98083327232,
+    "time": 1798712043
+  },
+  "earthquake_count_24h": 74,
+  "strongest_quake": {
+    "mag": 6,
+    "place": "144 km S of Boyolangu, Indonesia",
+    "lon": 111.8264,
+    "lat": -9.4194,
+    "depth": 67,
+    "time": 1798683420127
+  },
+  "proof": "3803fd56117d9466ade8b889e47ff490e99493436c86809309695c37dec05888"
+}
