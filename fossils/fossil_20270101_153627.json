@@ -1,0 +1,24 @@
+{
+  "seed": "b0d707c7c6574cf0e17d033abb3cf11e739a59f26e8951ffce18f3063ba20e6c",
+  "utc": "2027-01-01T15:36:27.902538+00:00",
+  "kp_index": {
+    "time": "2027-01-01T12:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": -51.486173888118,
+    "lon": -19.006203333555,
+    "altitude_km": 433.60756628612,
+    "time": 1798817787
+  },
+  "earthquake_count_24h": 40,
+  "strongest_quake": {
+    "mag": 5.1,
+    "place": "Macquarie Island region",
+    "lon": 157.412,
+    "lat": -57.3748,
+    "depth": 10,
+    "time": 1798785889406
+  },
+  "proof": "423b80303ba12b893f73a927226c7f82a1afb162187e40e80412afaf87939105"
+}
