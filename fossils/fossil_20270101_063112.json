@@ -1,0 +1,24 @@
+{
+  "seed": "d428409a90b15fe77db5db8fde3737c9fb4e2aa2c197e480d8c9754d8aca12b2",
+  "utc": "2027-01-01T06:31:12.556187+00:00",
+  "kp_index": {
+    "time": "2027-01-01T03:00:00",
+    "kp_index": 2.67
+  },
+  "iss": {
+    "lat": -29.840355803618,
+    "lon": 174.28937224758,
+    "altitude_km": 428.12406825793,
+    "time": 1798785072
+  },
+  "earthquake_count_24h": 49,
+  "strongest_quake": {
+    "mag": 5.1,
+    "place": "248 km ESE of Biak, Indonesia",
+    "lon": 138.0829,
+    "lat": -2.1748,
+    "depth": 25.572,
+    "time": 1798717024620
+  },
+  "proof": "0c13f893dd847cc7268a1d505b09c893741198ffa3e36a3723c303382ed51908"
+}
