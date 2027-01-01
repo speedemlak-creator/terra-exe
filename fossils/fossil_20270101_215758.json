@@ -1,0 +1,24 @@
+{
+  "seed": "f241e1946bf31c36dd2062d863580c88d69780817a150332bc3f74847c28af6c",
+  "utc": "2027-01-01T21:57:58.685486+00:00",
+  "kp_index": {
+    "time": "2027-01-01T18:00:00",
+    "kp_index": 4.0
+  },
+  "iss": {
+    "lat": -34.074914385117,
+    "lon": -66.553223922272,
+    "altitude_km": 429.30322954994,
+    "time": 1798840678
+  },
+  "earthquake_count_24h": 40,
+  "strongest_quake": {
+    "mag": 5.2,
+    "place": "117 km SSE of Pangai, Tonga",
+    "lon": -173.8909,
+    "lat": -20.7776,
+    "depth": 10,
+    "time": 1798835732406
+  },
+  "proof": "c2c9fee5cee2e79d281680e5917ee7ecf1bf0e22eb5b42c35380c67f302c47da"
+}
