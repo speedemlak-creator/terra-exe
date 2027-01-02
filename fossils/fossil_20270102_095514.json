@@ -1,0 +1,24 @@
+{
+  "seed": "fb630a661f7cce689fd53ff6a9a4418942bcdfad2b00d023d841cd27d9a5cec5",
+  "utc": "2027-01-02T09:55:14.410142+00:00",
+  "kp_index": {
+    "time": "2027-01-02T06:00:00",
+    "kp_index": 2.0
+  },
+  "iss": {
+    "lat": -27.714119112732,
+    "lon": -12.22657244923,
+    "altitude_km": 420.48196024167,
+    "time": 1798883714
+  },
+  "earthquake_count_24h": 41,
+  "strongest_quake": {
+    "mag": 5.4,
+    "place": "80 km WNW of Kirakira, Solomon Islands",
+    "lon": 161.2215,
+    "lat": -10.2383,
+    "depth": 48.88,
+    "time": 1798843413385
+  },
+  "proof": "e7dfd12c075e522a238d90d32f52a2b440193d888b6fe888eecdca8ad7d8d78e"
+}
